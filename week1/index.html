@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disha Upwanshi | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f8fc;
+            color: #29283d;
+            line-height: 1.7;
+        }
+
+        /* Header and Navigation */
+        header {
+            background: #211e38;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #b69aff;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b69aff;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 480px;
+            padding: 70px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+            background: #eeeaff;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: #7956d6;
+        }
+
+        .hero p {
+            margin-top: 18px;
+            font-size: 18px;
+            color: #5e5c70;
+        }
+
+        .hero img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7956d6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 22px;
+        }
+
+        .btn:hover {
+            background: #5e3cb5;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: #7956d6;
+            margin-bottom: 30px;
+        }
+
+        /* About */
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        .education {
+            margin-top: 25px;
+            padding: 20px;
+            background: #eeeaff;
+            border-radius: 12px;
+        }
+
+        /* Skills */
+        .skills {
+            background: #f0edff;
+        }
+
+        .skills ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+        }
+
+        .skills li {
+            background: white;
+            color: #6949bd;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-weight: bold;
+            box-shadow: 0 3px 10px #ddd8ef;
+        }
+
+        /* Projects and Highlights */
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 22px;
+        }
+
+        .card-content h3 {
+            color: #7956d6;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            display: inline-block;
+            color: #7956d6;
+            background: #eeeaff;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        /* Contact */
+        .contact {
+            background: #eeeaff;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin: 15px 0 5px;
+            font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .contact-form button {
+            background: #7956d6;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            margin-top: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .contact-form button:hover {
+            background: #5e3cb5;
+        }
+
+        /* Footer */
+        footer {
+            background: #211e38;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer a {
+            color: #b69aff;
+            text-decoration: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .project-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero img {
+                width: 240px;
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Disha.</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+
+                <h1>
+                    Hi, I'm <span>Disha Upwanshi</span>
+                </h1>
+
+                <p>
+                    Third-Year Information Technology Student
+                    | Aspiring Software & Web Developer.
+                    Passionate about building practical
+                    technology solutions.
+                </p>
+
+                <a href="#projects" class="btn">Explore My Work</a>
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                alt="Laptop displaying a web development workspace"
+            >
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+
+                <p>
+                    I am Disha Upwanshi, a third-year Information
+                    Technology student at Thakur College of
+                    Engineering and Technology, Mumbai.
+
+                    I have a strong foundation in Java,
+                    JavaScript, SQL, MongoDB, NoSQL and DBMS.
+
+                    I enjoy developing practical software and
+                    web applications and continuously improving
+                    my Data Structures and Algorithms skills.
+
+                    My goal is to build innovative technology
+                    solutions and grow as a software developer.
+                </p>
+
+                <div class="education">
+                    <h3>Education</h3>
+
+                    <p>
+                        <strong>B.E. – Information Technology</strong>
+                    </p>
+
+                    <p>Thakur College of Engineering and Technology</p>
+
+                    <p>2024 – 2028 | Third Year</p>
+
+                    <p><strong>CGPA: 8.79 / 10</strong></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+
+            <h2 class="section-title">My Skills</h2>
+
+            <ul>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>SQL</li>
+                <li>MongoDB</li>
+                <li>NoSQL</li>
+                <li>DBMS</li>
+                <li>Data Structures & Algorithms</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+            </ul>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+
+            <h2 class="section-title">Projects & Highlights</h2>
+
+            <div class="project-container">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600"
+                        alt="Digital cybersecurity and network security concept"
+                    >
+
+                    <div class="card-content">
+
+                        <h3>SAFEHER</h3>
+
+                        <p>
+                            Women's Safety Navigation App that
+                            provides safety-focused navigation
+                            using GPS, OpenStreetMap and route
+                            safety analysis.
+                        </p>
+
+                        <p>
+                            Includes multiple route alternatives,
+                            route-deviation detection, dynamic
+                            recalculation and an SOS API workflow.
+                        </p>
+
+                        <span class="tag">
+                            Flutter | Dart | Node.js
+                        </span>
+
+                    </div>
+                </article>
+
+                <!-- Highlight 2 -->
+                <article class="project-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600"
+                        alt="Team collaborating in a professional workplace"
+                    >
+
+                    <div class="card-content">
+
+                        <h3>Career Xone</h3>
+
+                        <p>
+                            Worked as a Social Media Manager Intern
+                            for one month.
+                        </p>
+
+                        <p>
+                            Assisted with social media content,
+                            video shoots, planning and scripting
+                            engaging content.
+                        </p>
+
+                        <span class="tag">
+                            Professional Experience
+                        </span>
+
+                    </div>
+                </article>
+
+                <!-- Highlight 3 -->
+                <article class="project-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+                        alt="Students working together on an innovative technology project"
+                    >
+
+                    <div class="card-content">
+
+                        <h3>THINK AI Innovation Challenge 3.0</h3>
+
+                        <p>
+                            Participated in an AI-focused
+                            innovation challenge in September 2025.
+                        </p>
+
+                        <p>
+                            Contributed to the development and
+                            presentation of a technology-based
+                            solution.
+                        </p>
+
+                        <span class="tag">
+                            Achievement | September 2025
+                        </span>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+
+            <h2 class="section-title">Contact Me</h2>
+
+            <p style="text-align:center; margin-bottom:25px;">
+                Have an opportunity or an interesting idea?
+                Let's connect!
+            </p>
+
+            <form class="contact-form" onsubmit="sendMessage(event)">
+
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message..."
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Disha Upwanshi. All Rights Reserved.</p>
+
+        <p>
+            <a href="mailto:dishaupwanshi@gmail.com">
+                Email Me
+            </a>
+            |
+            <a href="https://www.linkedin.com/in/disha-upwanshi-159a5234b"
+               target="_blank">
+                LinkedIn
+            </a>
+        </p>
+
+        <p>Designed with passion and creativity.</p>
+
+    </footer>
+
+    <script>
+        function sendMessage(event) {
+            event.preventDefault();
+
+            alert("Thank you! Your message has been submitted.");
+
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
