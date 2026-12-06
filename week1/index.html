@@ -1,23 +1,29 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Disha Upwanshi | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- HEADER -->
     <header>
+
         <h2>Disha.</h2>
 
         <nav>
@@ -29,14 +35,22 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+
+        <!-- Dark / Light Mode Button -->
+        <button id="themeToggle" class="theme-toggle" type="button">
+            🌙 Dark Mode
+        </button>
+
     </header>
+
 
     <main>
 
-        <!-- Home Section -->
+        <!-- HOME SECTION -->
         <section class="hero" id="home">
 
             <div class="hero-content">
+
                 <p>HELLO, WELCOME TO MY PORTFOLIO</p>
 
                 <h1>
@@ -50,7 +64,10 @@
                     technology solutions.
                 </p>
 
-                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="#projects" class="btn">
+                    Explore My Work
+                </a>
+
             </div>
 
             <img
@@ -60,7 +77,8 @@
 
         </section>
 
-        <!-- About Section -->
+
+        <!-- ABOUT SECTION -->
         <section id="about">
 
             <h2 class="section-title">About Me</h2>
@@ -84,23 +102,29 @@
                 </p>
 
                 <div class="education">
+
                     <h3>Education</h3>
 
                     <p>
                         <strong>B.E. – Information Technology</strong>
                     </p>
 
-                    <p>Thakur College of Engineering and Technology</p>
+                    <p>
+                        Thakur College of Engineering and Technology
+                    </p>
 
                     <p>2024 – 2028 | Third Year</p>
 
                     <p><strong>CGPA: 8.79 / 10</strong></p>
+
                 </div>
 
             </div>
+
         </section>
 
-        <!-- Skills Section -->
+
+        <!-- SKILLS SECTION -->
         <section class="skills" id="skills">
 
             <h2 class="section-title">My Skills</h2>
@@ -122,14 +146,15 @@
 
         </section>
 
-        <!-- Projects Section -->
+
+        <!-- PROJECTS SECTION -->
         <section id="projects">
 
             <h2 class="section-title">Projects & Highlights</h2>
 
             <div class="project-container">
 
-                <!-- Project 1 -->
+                <!-- PROJECT 1 -->
                 <article class="project-card">
 
                     <img
@@ -159,9 +184,11 @@
                         </span>
 
                     </div>
+
                 </article>
 
-                <!-- Highlight 2 -->
+
+                <!-- PROJECT 2 -->
                 <article class="project-card">
 
                     <img
@@ -189,9 +216,11 @@
                         </span>
 
                     </div>
+
                 </article>
 
-                <!-- Highlight 3 -->
+
+                <!-- PROJECT 3 -->
                 <article class="project-card">
 
                     <img
@@ -219,12 +248,15 @@
                         </span>
 
                     </div>
+
                 </article>
 
             </div>
+
         </section>
 
-        <!-- Contact Section -->
+
+        <!-- CONTACT SECTION -->
         <section class="contact" id="contact">
 
             <h2 class="section-title">Contact Me</h2>
@@ -234,7 +266,8 @@
                 Let's connect!
             </p>
 
-            <form class="contact-form" onsubmit="sendMessage(event)">
+            <!-- Contact Form -->
+            <form class="contact-form" id="contactForm" novalidate>
 
                 <label for="name">Your Name</label>
 
@@ -266,7 +299,13 @@
                     required
                 ></textarea>
 
-                <button type="submit">Send Message</button>
+                <button type="submit">
+                    Send Message
+                </button>
+
+                <!-- JavaScript validation message -->
+                <p id="formMessage" class="form-feedback"
+                   aria-live="polite"></p>
 
             </form>
 
@@ -274,7 +313,8 @@
 
     </main>
 
-    <!-- Footer -->
+
+    <!-- FOOTER -->
     <footer>
 
         <p>© 2026 Disha Upwanshi. All Rights Reserved.</p>
@@ -283,9 +323,11 @@
             <a href="mailto:dishaupwanshi@gmail.com">
                 Email Me
             </a>
+
             |
+
             <a href="https://www.linkedin.com/in/disha-upwanshi-159a5234b"
-               target="_blank">
+               target="_blank" rel="noopener noreferrer">
                 LinkedIn
             </a>
         </p>
@@ -294,15 +336,9 @@
 
     </footer>
 
-    <script>
-        function sendMessage(event) {
-            event.preventDefault();
 
-            alert("Thank you! Your message has been submitted.");
-
-            event.target.reset();
-        }
-    </script>
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
 
 </body>
 </html>
